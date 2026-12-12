@@ -26,7 +26,7 @@
         </p>
 
         @foreach ($errors->all() as $pesan)
-            <p style="color:red;">{{ $pesan }}</p>
+            <p>{{ $pesan }}</p>
         @endforeach
 
         <button type="submit">Simpan</button>
